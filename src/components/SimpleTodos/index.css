@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffc2a0;
+  height: 100vh;
+}
+.todos-container {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 15px;
+  width: 80%;
+  padding: 24px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  max-width: 1140px;
+}
+@media screen and (min-width: 768px) {
+  .todos-container {
+    padding: 40px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+}
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 12px;
+  margin-bottom: 14px;
+}
+@media screen and(min-width:768px){
+    .heading{
+        font-size: 48px;
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+}
+
+.todo-list{
+    padding-left: 0px;
+}
